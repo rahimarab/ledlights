@@ -6,10 +6,10 @@
 <title>300W LED Shoebox Light | SKU 1032 | Roshan Electric Store</title>
 <style>
 :root{--bg:#090b0e;--panel:#14171b;--gold:#c9a45c;--gold2:#ead39c;--ink:#f5f3ed;--muted:#b4b4ae;--line:#34332e;--paper:#f6f5f1}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Arial,Helvetica,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Arial,Helvetica,sans-serif;overflow-x:hidden}img{display:block;max-width:100%}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
 .top{border-bottom:1px solid var(--line);color:var(--muted);font-size:11px;letter-spacing:.16em;padding:10px 0;text-transform:uppercase}.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:900;letter-spacing:.12em}.brand small{display:block;color:var(--gold);font-size:9px;letter-spacing:.2em}.nav a:last-child{border:1px solid var(--gold);padding:10px 16px;color:var(--gold);font-size:11px;letter-spacing:.1em}
 main{padding:44px 0 80px}.crumb{font-size:12px;color:var(--muted);margin-bottom:28px}.crumb span{color:var(--gold)}
-.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:center}.gallery{background:#fff;border-radius:4px;padding:20px;display:grid;gap:12px}.mainimg{height:440px;display:grid;place-items:center;overflow:hidden}.mainimg img{max-width:100%;max-height:100%;object-fit:contain}.thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.thumb{height:110px;border:1px solid #e1e1e1;display:grid;place-items:center;overflow:hidden;background:#fff}.thumb img{width:100%;height:100%;object-fit:contain}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:center}.gallery{background:#fff;border-radius:8px;padding:clamp(10px,2vw,20px);display:grid;gap:12px;min-width:0}.mainimg{height:clamp(240px,38vw,440px);display:grid;place-items:center;overflow:hidden;background:#fff}.mainimg img{width:100%;height:100%;object-fit:contain}.thumbs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.thumb{height:clamp(72px,10vw,110px);border:1px solid #e1e1e1;display:grid;place-items:center;overflow:hidden;background:#fff;padding:4px;cursor:pointer}.thumb img{width:100%;height:100%;object-fit:contain}.thumb:focus-visible,.thumb.active{outline:2px solid var(--gold);outline-offset:2px}
 .eyebrow{color:var(--gold);font-size:11px;font-weight:bold;letter-spacing:.2em;text-transform:uppercase}.sku{font-size:12px;color:var(--muted);letter-spacing:.12em;margin:12px 0}.hero h1{font-size:clamp(36px,5vw,58px);line-height:1.04;letter-spacing:-.04em;margin:10px 0 18px}.hero h1 em{font-style:normal;color:var(--gold2)}.intro{color:#c6c4bd;max-width:560px}.chips{display:flex;gap:9px;flex-wrap:wrap;margin:22px 0}.chip{border:1px solid #514936;color:var(--gold2);font-size:11px;padding:7px 10px;letter-spacing:.04em}.cta{display:inline-block;background:var(--gold);color:#111;padding:14px 21px;font-size:11px;font-weight:900;letter-spacing:.12em;margin-top:10px}.subcta{display:inline-block;border:1px solid #62573f;color:var(--gold2);padding:13px 19px;font-size:11px;font-weight:bold;letter-spacing:.1em;margin:10px 0 0 8px}
 .section{padding:70px 0;border-top:1px solid var(--line)}.section h2{font-size:34px;line-height:1.15;margin:8px 0 14px}.section p{color:var(--muted);max-width:760px}.specgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:28px 0}.spec{background:var(--panel);border:1px solid var(--line);padding:18px}.spec b{display:block;color:var(--gold2);font-size:22px}.spec small{color:var(--muted);font-size:11px;letter-spacing:.1em;text-transform:uppercase}
 .tablewrap{overflow-x:auto;border:1px solid var(--line)}table{width:100%;border-collapse:collapse;min-width:520px}td,th{text-align:left;padding:13px 16px;border-bottom:1px solid var(--line);font-size:13px}th{color:var(--gold2);font-weight:700;background:#17191b}td:first-child{color:#d9d5ca;width:40%}tr:last-child td{border:0}
@@ -18,8 +18,8 @@ main{padding:44px 0 80px}.crumb{font-size:12px;color:var(--muted);margin-bottom:
 .note{font-size:12px;color:#aaa69b;border-left:2px solid var(--gold);padding:8px 14px;margin-top:20px}
 .quote{background:linear-gradient(120deg,#191a1b,#25221b);border:1px solid #5d5037;padding:34px;display:flex;justify-content:space-between;align-items:center;gap:25px}.quote h2{margin:0 0 8px;font-size:28px}.quote p{margin:0;color:var(--muted);font-size:13px}
 footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:11px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-@media(max-width:800px){.hero{grid-template-columns:1fr;gap:30px}.mainimg{height:350px}.specgrid{grid-template-columns:repeat(2,1fr)}.features{grid-template-columns:repeat(2,1fr)}.quote{display:block}.quote .cta{margin-top:20px}}
-@media(max-width:520px){.wrap{width:calc(100% - 28px)}.nav{height:66px}.nav a:last-child{padding:8px 10px;font-size:9px}.mainimg{height:280px}.thumb{height:80px}.section{padding:48px 0}.section h2{font-size:28px}.cct{grid-template-columns:repeat(2,1fr)}.features{grid-template-columns:1fr}.hero h1{font-size:39px}}
+@media(max-width:800px){.hero{grid-template-columns:1fr;gap:28px}.hero>div:last-child{min-width:0}.specgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.features{grid-template-columns:repeat(2,minmax(0,1fr))}.quote{display:block}.quote .cta{margin-top:20px}.section{padding:54px 0}}
+@media(max-width:520px){.wrap{width:calc(100% - 28px)}.top{font-size:9px}.nav{height:auto;min-height:66px;align-items:center;gap:8px}.brand{font-size:13px;letter-spacing:.06em}.brand small{font-size:8px}.nav a:last-child{padding:8px 9px;font-size:9px;white-space:nowrap}.main{padding-top:24px}.crumb{margin-bottom:18px}.gallery{padding:10px;gap:9px}.mainimg{height:clamp(220px,68vw,310px)}.thumb{height:76px;padding:3px}.hero{gap:22px}.hero h1{font-size:clamp(34px,10vw,42px)}.intro{font-size:14px}.cta,.subcta{display:inline-flex;justify-content:center;margin:8px 6px 0 0;padding:12px 13px;font-size:10px}.section{padding:42px 0}.section h2{font-size:27px}.specgrid,.cct{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.spec{padding:13px}.spec b{font-size:19px}.cct div{padding:14px 8px}.cct b{font-size:21px}.cct span{font-size:11px}.features{grid-template-columns:1fr}.quote{padding:22px}.quote h2{font-size:24px}td,th{padding:11px 12px;font-size:12px}}
 </style>
 </head>
 <body>
@@ -28,9 +28,13 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
 <main class="wrap">
 <div class="crumb"><a href="../index.html">Home</a> / <a href="../index.html#products">Shoebox Lights</a> / <span>SKU 1032</span></div>
 <div class="hero">
-<div class="gallery">
-<div class="mainimg"><div style="text-align:center;color:#555"><div style="font-size:13px;font-weight:bold;letter-spacing:.12em">SKU 1032 PRODUCT IMAGE</div><div style="font-size:11px;margin-top:8px">Front / side / rear product photos to be connected</div></div></div>
-<div class="thumbs"><div class="thumb"><span style="color:#777;font-size:11px">Front View</span></div><div class="thumb"><span style="color:#777;font-size:11px">Side View</span></div><div class="thumb"><span style="color:#777;font-size:11px">Rear View</span></div></div>
+<div class="gallery" aria-label="SKU 1032 product photo gallery">
+<div class="mainimg"><img id="mainProductImage" src="images/file_00000000393881f693b90232849aa332.png" alt="300W LED Shoebox Light SKU 1032 product view" fetchpriority="high"></div>
+<div class="thumbs">
+<button class="thumb active" type="button" aria-label="Show product photo 1" data-photo="images/file_00000000393881f693b90232849aa332.png"><img src="images/file_00000000393881f693b90232849aa332.png" alt="Shoebox light photo 1"></button>
+<button class="thumb" type="button" aria-label="Show product photo 2" data-photo="images/file_0000000056c881f69bd97482a875314c.png"><img src="images/file_0000000056c881f69bd97482a875314c.png" alt="Shoebox light photo 2"></button>
+<button class="thumb" type="button" aria-label="Show product photo 3" data-photo="images/file_0000000073a881f6a7cc11e09006b56f.png"><img src="images/file_0000000073a881f6a7cc11e09006b56f.png" alt="Shoebox light photo 3"></button>
+</div>
 </div>
 <div><div class="eyebrow">LED Shoebox Light · Type III</div><div class="sku">SKU 1032 &nbsp; | &nbsp; P/N AST-S-G03F-300WBT3SA1-abcdefg</div>
 <h1>300W LED <em>Shoebox Light</em></h1>
@@ -50,11 +54,20 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
 </tbody></table></div>
 <div class="note">Values and options are presented as listed in the supplied specification sheet. Confirm final configuration, accessories and availability when requesting a quote.</div>
 </section>
-<section class="section"><div class="eyebrow">Available color temperatures</div><h2>Choose the light color for your project</h2><div class="cct"><div><b>3000K</b><span>39,000 lumens</span></div><div><b>4000K</b><span>42,000 lumens</span></div><div><b>5000K</b><span>42,000 lumens</span></div><div><b>5700K</b><span>42,000 lumens</span></div></div></section>
+<section class="section"><div class="eyebrow">Available color temperatures</div><h2>Choose the light color for your project</h2><div class="cct"><div><b>3000K</b><span>Warm White · 39,000 lumens</span></div><div><b>4000K</b><span>Neutral White · 42,000 lumens</span></div><div><b>5000K</b><span>Bright White · 42,000 lumens</span></div><div><b>5700K</b><span>Daylight · 42,000 lumens</span></div></div></section>
 <section class="section"><div class="eyebrow">Product advantages</div><h2>Features & applications</h2><div class="features">
 <div class="feature"><b>Lumileds LED chips</b><span>SMD2835 LED package, as specified.</span></div><div class="feature"><b>0–10V dimming</b><span>Standard dimming capability.</span></div><div class="feature"><b>Outdoor protection</b><span>IP65 wet-location rating.</span></div><div class="feature"><b>Die-cast aluminum</b><span>Housing available in bronze, black or customized color.</span></div><div class="feature"><b>Sports & recreation</b><span>Basketball, tennis and badminton courts; football fields and stadiums.</span></div><div class="feature"><b>Outdoor areas</b><span>School playgrounds, community plazas and road lighting.</span></div></div>
 </section>
 <section class="section" id="quote"><div class="quote"><div><div class="eyebrow">Have a project in mind?</div><h2>Request pricing for SKU 1032</h2><p>Contact Roshan Electric Store with your quantity, mounting preference and project requirements.</p></div><a class="cta" href="mailto:sales@ledkingtx.com?subject=Quote%20Request%20-%20SKU%201032">EMAIL PRODUCT INQUIRY</a></div></section>
 </main>
 <footer><div class="wrap foot"><span>ROSHAN ELECTRIC STORE · LED LIGHTING</span><span>Product information based on supplied SKU 1032 specification sheet.</span></div></footer>
+<script>
+document.querySelectorAll('.thumb[data-photo]').forEach(button => {
+  button.addEventListener('click', () => {
+    document.getElementById('mainProductImage').src = button.dataset.photo;
+    document.querySelectorAll('.thumb').forEach(item => item.classList.remove('active'));
+    button.classList.add('active');
+  });
+});
+</script>
 </body></html>
