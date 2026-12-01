@@ -82,12 +82,31 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
 </main>
 <footer><div class="wrap foot"><span>ROSHAN ELECTRIC STORE · LED LIGHTING</span><span>Product information based on supplied SKU 1032 specification sheet.</span></div></footer>
 <script>
-document.querySelectorAll('.thumb[data-photo]').forEach(button => {
+const mainProductImage = document.getElementById('mainProductImage');
+document.querySelectorAll('.thumb').forEach(button => {
   button.addEventListener('click', () => {
-    document.getElementById('mainProductImage').src = button.dataset.photo;
-    document.querySelectorAll('.thumb').forEach(item => item.classList.remove('active'));
-    button.classList.add('active');
+    const thumbnailImage = button.querySelector('img');
+    const selectedSource = thumbnailImage.currentSrc || thumbnailImage.src;
+    const selectedAlt = thumbnailImage.alt || '300W LED Shoebox Light SKU 1032';
+    const fullImage = new Image();
+    fullImage.onload = () => {
+      mainProductImage.src = selectedSource;
+      mainProductImage.alt = selectedAlt;
+      document.querySelectorAll('.thumb').forEach(item => {
+        item.classList.remove('active');
+        item.setAttribute('aria-pressed', 'false');
+      });
+      button.classList.add('active');
+      button.setAttribute('aria-pressed', 'true');
+    };
+    fullImage.onerror = () => {
+      mainProductImage.src = selectedSource;
+    };
+    fullImage.src = selectedSource;
   });
+});
+document.querySelectorAll('.thumb').forEach((button,index) => {
+  button.setAttribute('aria-pressed', index === 0 ? 'true' : 'false');
 });
 </script>
 </body></html>
